@@ -1,0 +1,221 @@
+:root {
+  --color_hero: #030718;
+  --color-second: #57e1ff;
+  --color-bg-accent: #6a54ff;
+
+  --color-text-hero: #ffffff;
+  --color-text-second: #000000;
+  --color-text-accent: #35ff9e;
+  --color-sub-text: #e7f7f8;
+  --color-sub-text-accent: #a5aebc;
+
+  --color-btn: #0f2938;
+  --color-btn-accent: #241f60;
+
+  --color-input: #201a4f;
+  --color-text-input: #6c688b;
+
+  --color-dropdown: #eaeff0;
+
+  --transition: all 0.4s ease-out;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+  color: var(--color-text-hero);
+  font-size: 1.6rem;
+  line-height: 1.2;
+  font-weight: 400;
+  word-wrap: break-word;
+}
+
+.no-scroll {
+  overflow: hidden;
+  height: 100vh;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: var(--color-text-hero);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+button {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 500;
+  text-transform: uppercase;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+
+  padding: 11px 24px;
+  cursor: pointer;
+
+  transition: var(--transition);
+}
+
+button:not(.hamburger):hover {
+  background-color: var(--color-bg-accent);
+  color: var(--color-text-hero);
+}
+
+.btn_hero {
+  background-color: var(--color-second);
+  color: var(--color_hero);
+  font-size: 16px;
+  box-shadow: 0px 0px 4px var(--color-second);
+}
+
+.btn_second {
+  background-color: var(--color-btn);
+  color: var(--color-second);
+  border: 1px solid var(--color-second);
+  font-size: 14px;
+  box-shadow: 0px 0px 4px var(--color-second);
+}
+
+.btn_accent {
+  width: 413px;
+  background-color: var(--color-btn-accent);
+  color: var(--color-second);
+  font-size: 24px;
+  text-align: end;
+  padding-right: 40px;
+}
+
+.btn_toggle {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  z-index: 10;
+}
+
+header,
+footer,
+.hero,
+.pastTransactions,
+.tariffs {
+  background-color: var(--color_hero);
+}
+
+.numbers::before,
+.companies::before {
+  content: url(../img/rectangle.png);
+  position: absolute;
+  top: -60px;
+  left: 0;
+  z-index: 15;
+}
+
+.input_container {
+  position: relative;
+  max-width: 500px;
+}
+
+input {
+  width: 100%;
+  border: none;
+  flex-grow: 1;
+  background-color: var(--color-input);
+  border-radius: 4px;
+  padding: 20px 4px 20px 16px;
+}
+
+input::placeholder {
+  color: var(--color-text-input);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.input_btn {
+  position: absolute;
+  top: 3px;
+  right: 4px;
+  padding: 16px 24px;
+}
+
+h1 {
+  font-size: clamp(3.4rem, 7vw, 6rem);
+  font-weight: 700;
+  word-wrap: break-word;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: clamp(2.8rem, 7vw, 4.4rem);
+  font-weight: 700;
+  color: var(--color-text-second);
+  text-transform: uppercase;
+}
+
+h3 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+h4 {
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.pastTransactions h2,
+.tariffs h2 {
+  color: var(--color-text-hero);
+}
+
+@media screen and (max-width: 1024px) {
+  .input_container:not(.header_input_container) {
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .numbers::before,
+  .companies::before {
+    content: url(../img/mobailRectangle.png) !important;
+    position: absolute;
+    top: -60px;
+    left: 0;
+    z-index: 15;
+  }
+
+  .input_btn:not(.header_input_btn) {
+    width: 100%;
+    position: relative;
+    margin-top: 8px;
+  }
+
+  .header_input_container {
+    width: 100%;
+  }
+
+  .btn_accent {
+    width: 340px;
+    margin-right: 0;
+  }
+}
+
+@media screen and (max-width: 369px) {
+  .btn_accent {
+    width: 100%;
+    text-align: center;
+  }
+}

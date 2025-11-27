@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./img/fav.png" />
+    <!-- ================FONTS============== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ================CSS============== -->
+    <link rel="stylesheet" href="./style/normalize.css" />
+    <link rel="stylesheet" href="./style/container.css" />
+    <link rel="stylesheet" href="./style/base.css" />
+    <link rel="stylesheet" href="./style/header.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <title>TradeBlade</title>
+  </head>
+  <body>
+    <header>
+      <div class="container header_container">
+        <img src="./img/logo.svg" alt="logo" class="logo" />
+        <nav>
+          <ul class="header_nav">
+            <li><a href="#numbers">ЦИФРЫ</a></li>
+            <li><a href="#pastTransactions">СДЕЛКИ ОНЛАЙН</a></li>
+            <li><a href="#companies">О КОМПАНИИ</a></li>
+            <li><a href="#tariffs">ТАРИФЫ</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <div class="header_btn_container">
+          <button type="button" class="btn_second">вход</button>
+          <button type="button" class="btn_hero">регистрация</button>
+        </div>
+      </div>
+    </header>
+
+    <header class="header_mobile">
+      <div class="container">
+        <a href="/" class="logo">
+          <img src="./img/logo.svg" alt="logo" class="logo" />
+        </a>
+
+        <button class="hamburger">&#9776;</button>
+        <button class="cross">&#735;</button>
+        <div class="menu">
+          <nav>
+            <ul class="nav_list_mobail">
+              <li><a href="#numbers">ЦИФРЫ</a></li>
+              <li><a href="#pastTransactions">СДЕЛКИ ОНЛАЙН</a></li>
+              <li><a href="#companies">О КОМПАНИИ</a></li>
+              <li><a href="#tariffs">ТАРИФЫ</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+
+          <div class="header_mobail_btn_container">
+            <button type="button" class="btn_second">Войти</button>
+            <button type="button" class="btn_hero">регистрация</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero_container">
+          <div class="hero_right">
+            <h1>моментально Копируй сделки профи трейдеров</h1>
+            <p class="hero_descr">
+              Начни копировать сделки с успешной командой профессиональных
+              трейдеров в автоматическом режиме.
+            </p>
+
+            <div class="input_container header_input_container">
+              <input type="email" placeholder="Ваш e–mail" />
+
+              <button type="submit" class="btn_hero input_btn header_input_btn">
+                начать
+              </button>
+            </div>
+
+            <p class="hero_sub_text">5 дней бесплатного пользования</p>
+          </div>
+
+          <div class="hero_left">
+            <img src="./img/heroImg.png" alt="hero img" />
+          </div>
+        </div>
+      </section>
+
+      <section class="numbers" id="numbers">
+        <div class="container numbers_container">
+          <div>
+            <h2>Цифры</h2>
+            <p class="numbers_descr">Cентябрь 2022</p>
+          </div>
+
+          <div>
+            <ul class="numbers_list">
+              <li>
+                <p class="numbers_item_descr">Торговой прибыли</p>
+                <span class="count-up" data-target="2756">2756</span><span>%</span>
+              </li>
+              <li>
+                <p class="numbers_item_descr">фьючерсных и спотовых сделок</p>
+                <span class="count-up" data-target="67">67</span>
+              </li>
+              <li>
+                <p class="numbers_item_descr">прибыль подписчиков</p>
+                <span class="count-up" data-target="375000">375000</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="pastTransactions" id="pastTransactions">
+        <div class="container pastTransactions_container">
+          <h2>Прошедшие сделки</h2>
+          <p>Онлайн</p>
+
+          <div class="swiper deals-slider">
+            <div class="swiper-wrapper deals-wrapper"></div>
+
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="companies" id="companies">
+        <div class="container companies_container">
+          <div class="companies_right">
+            <h2>О компании</h2>
+            <p>
+              Мы опытная команда, для которой трейдинг – профессия. TradeBlade
+              является авторизованным официальным брокером биржи Binance.
+            </p>
+
+            <p>
+              Он представляет пользователям множество преимуществ, таких как
+              более високая скорость синхронизации API и возможность создать
+              учетную запись Binance через платформу TradeBlade всего в 1 клик.
+            </p>
+          </div>
+
+          <div class="companies_left">
+            <p>
+              Попробуйте сейчас и получите<br />
+              5 дней бесплатного пользования
+            </p>
+
+            <div class="input_container">
+              <input type="email" placeholder="Ваш e–mail" />
+
+              <button type="submit" class="btn_hero input_btn">
+                попробовать
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tariffs" id="tariffs">
+        <div class="container tariffs_container">
+          <h2>тарифы</h2>
+
+          <div class="exchange_toggle">
+            <button type="button" class="btn_hero btn_toggle">СПОТ</button>
+            <button type="button" class="btn_accent">фьючерс</button>
+          </div>
+
+          <div class="tariff_cards">
+            <article class="tariff_card card_standard">
+              <div class="article_header">
+                <h3>STANDART</h3>
+
+                <ul class="tariff_features">
+                  <li>Ручной трейдинг</li>
+                  <li>
+                    Автоматическое или полуавтоматическое копирование сделок
+                  </li>
+                  <li>Личный кабинет со статистикой</li>
+                  <li>Среднесрочные сделки с уровнями набора портфеля</li>
+                </ul>
+              </div>
+              <div class="tariff_price_block">
+                <span class="price_value">$234 <sup>-35%</sup></span>
+
+                <span class="price_duration">12 месяцев</span>
+              </div>
+
+              <button class="btn btn_hero" type="button">
+                ПОПРОБОВАТЬ
+                <span class="trial_info">5 дней бесплатно</span>
+              </button>
+            </article>
+
+            <article class="tariff_card card_vip">
+              <div class="article_header">
+                <h3>VIP</h3>
+
+                <ul class="tariff_features">
+                  <li>Ручной трейдинг</li>
+                  <li>
+                    Автоматическое или полуавтоматическое копирование сделок
+                  </li>
+                  <li>Личный кабинет со статистикой</li>
+                  <li>Краткосрочные, среднесрочные и инвест сделки</li>
+                  <li>Доступ в Vip чат с командой</li>
+                  <li>Наш авторский курс по трейдингу</li>
+                </ul>
+              </div>
+              <div class="tariff_price_block">
+                <span class="price-value">$585 <sup>-35%</sup></span>
+                <span class="price-duration">12 месяцев</span>
+              </div>
+
+              <button class="btn btn_hero" type="button">
+                ПОПРОБОВАТЬ
+                <span class="trial_info">5 дней бесплатно</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="container faq_container">
+          <h2>ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ</h2>
+
+          <div class="faq_list">
+            <details class="faq_item">
+              <summary class="faq_question">Что такое TradeBlade</summary>
+
+              <div class="faq_answer">
+                <p>
+                  Мы опытная команда, для которой трейдинг – профессия.
+                  TradeBlade является авторизованным официальным брокером биржи
+                  Binance.
+                </p>
+                <p>
+                  Он представляет пользователям множество преимуществ, таких как
+                  более высокая скорость синхронизации API и возможность создать
+                  учетную запись Binance через платформу TradeBlade всего в 1
+                  клик.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq_item">
+              <summary class="faq_question">
+                Что TradeBlade предлагает инвесторам
+              </summary>
+
+              <div class="faq_answer">
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Dignissimos placeat obcaecati aliquam. Enim facilis, nisi et
+                  eius ea natus tempora est, accusantium officia cumque quos sed
+                  laudantium at. Adipisci quae, laudantium explicabo optio,
+                  facilis itaque, consequuntur molestiae iure iste debitis
+                  deleniti perferendis? Dicta reiciendis exercitationem ipsam
+                  animi molestias deserunt totam.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq_item">
+              <summary class="faq_question">
+                Должен ли я перевести свои средства на TradeBlade
+              </summary>
+
+              <div class="faq_answer">
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Cupiditate fugiat ad corrupti at et itaque, culpa consequatur
+                  rerum eligendi aperiam amet iusto sed laudantium quaerat earum
+                  nobis minima ea in.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer_container">
+        <div class="footer_top">
+          <p>Быстрая навигация</p>
+          <div class="footer_logo">
+            <img src="./img/logo.svg" alt="logo" class="logo" />
+          </div>
+        </div>
+
+        <div class="footer_bottom">
+          <nav class="footer_nav">
+            <ul class="nav_list">
+              <li><a href="#numbers">ЦИФРЫ</a></li>
+              <li><a href="#pastTransactions">СДЕЛКИ ОНЛАЙН</a></li>
+              <li><a href="#companies">О КОМПАНИИ</a></li>
+              <li><a href="#tariffs">ТАРИФЫ</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <p class="copyright">
+              &copy; 2022 TradeBlade. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/jquery-3.7.1.min.js"></script>
+    <script src="./js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./js/jquery-migrate-3.5.0.min.js"></script>
+
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+
+    <script src="./js/swiper.js"></script>
+    <script src="./js/scripts.js"></script>
+  </body>
+</html>
